@@ -1,0 +1,215 @@
+/* ================= COMMON ================= */
+
+.header {
+  background: #fff;
+  border-bottom: 1px solid #eee;
+}
+
+.logo {
+  height: 32px;
+}
+.p-menubar .p-menuitem .p-menuitem-content{
+  background-color: transparent;
+  padding: 20px 0px;
+}
+
+.p-menubar .p-submenu-list .p-menuitem .p-menuitem-content{
+  background-color: transparent;
+  padding: 0px;
+}
+
+.p-menubar .p-menuitem{
+  margin-right: 20px;
+}
+.p-submenu-list{
+  min-width: 220px;
+}
+.p-submenu-list .p-menuitem{
+  margin-right: 0px;
+  padding: 0px;
+}
+.p-submenu-list .p-menuitem .p-menuitem-link{
+  padding: 10px;
+    border-bottom: 1px solid #ddd;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.p-menubar .p-submenu-list > .p-menuitem-active > .p-submenu-list{
+  position: absolute;
+  left: 100%;
+  top: 0px;
+}
+
+/* ================= DESKTOP ================= */
+
+.desktop-only {
+  display: block;
+  /* padding: 10px 0px; */
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.desktop-menubar {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: none;
+  background: transparent;
+  margin-left: 60px;
+}
+
+.desktop-menubar .p-menubar-root-list > li > a {
+  font-weight: 600;
+  padding: 14px 18px;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ddd;
+  padding: 6px 10px;
+  border-radius: 6px;
+  min-width: 260px;
+  margin-right: 50px;
+}
+
+.search-box input {
+  border: none;
+  outline: none;
+  margin-left: 6px;
+  width: 100%;
+  box-shadow: none;
+}
+
+.header-icon {
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.cart-icon {
+  position: relative;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.cart-icon .p-badge {
+  position: absolute;
+  top: -6px;
+  right: -8px;
+  width: 18px;
+  min-width: 18px;
+  height: 18px;
+  line-height: 18px;
+  font-size: 10px;
+}
+
+/* ================= MOBILE ================= */
+
+.mobile-only {
+  display: none;
+}
+
+.mobile-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.mobile-icons {
+  display: flex;
+  gap: 14px;
+}
+
+.mobile-sidebar {
+  width: 280px;
+}
+
+.mobile-search {
+  margin-bottom: 16px;
+}
+
+/* ================ MOBILE SEARCH UNDER LOGO ================= */
+
+.mobile-header {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.mobile-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.mobile-search-bar {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ddd;
+  padding: 8px 12px;
+  border-radius: 6px;
+  width: 100%;
+}
+
+.mobile-search-bar i {
+  margin-right: 8px;
+  font-size: 14px;
+}
+
+.mobile-search-bar input {
+  border: none;
+  outline: none;
+  width: 100%;
+  box-shadow: none;
+}
+
+.p-panelmenu-header-link{
+  display: block;
+  padding: 10px;
+    border-bottom: 1px solid rgb(161, 161, 161);
+    font-size: 14px;
+    background-color: #f3f3f3;
+    color: #494949;
+}
+.p-panelmenu-header-link .p-icon{
+  float: right;
+  margin-top: 3px;
+  color: #494949;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 991px) {
+  .desktop-only {
+    display: none;
+  }
+
+  .mobile-only {
+    display: block;
+  }
+
+  .p-submenu-list .p-menuitem .p-menuitem-link{
+    display: block;
+  }
+
+  .p-submenu-list .p-menuitem .p-menuitem-link .p-icon.p-submenu-icon{
+    float: right;
+  }
+}
